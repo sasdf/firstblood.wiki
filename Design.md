@@ -23,3 +23,5 @@ For the same reason,
 our `read` (alias of `exactly` or `readexactly`) method will return a string/bytes with exactly the given size.
 
 If you know nothing about the size and the delimiter, use `some` (alias of `readsome`) to get all currently available data.
+
+In order to avoid the resource being exhausted, the underlying buffer will raise an `OverflowError` when it grows too large.
